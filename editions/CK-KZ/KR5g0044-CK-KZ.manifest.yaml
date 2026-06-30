@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0044/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0044/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 全真清規
+  date: '2015-08-29 02:49:25.432490'
+  source:
+    repository: kanripo
+    path: KR5g0044
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0044_000-CK-KZ.yaml, hash: 'sha256:ccee88290389d479b08db2a6fce73c36aebc36c4a38e0ec8e68438260595fad8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0044_000-CK-KZ.markers.yaml, hash: 'sha256:0fd0062b63323fe616fc6b568b48d5f73a61eb29bbd99677fbf95c4c77d1c7eb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0044_CK-KZ_01p081a
+    span:
+    - body
+    - 0
+    - 4786
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d12dbfbbdd7bdc2540f0266f64b47f76306ed095e178e2e8533e2e441d7ff398
